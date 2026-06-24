@@ -1,0 +1,133 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.login-container{
+    width:100vw;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background-position:center;
+    background-size:cover;
+    background-repeat:no-repeat;
+}
+
+.login-card{
+
+    width:420px;
+
+    background:rgba(0,0,0,0.25);
+
+    border:1px solid rgba(255,255,255,0.2);
+
+    backdrop-filter:blur(15px);
+
+    padding:50px;
+
+    border-radius:25px;
+
+    color:white;
+
+    box-shadow:0 0 25px rgba(255,255,255,.2);
+
+}
+
+.login-card h1{
+
+    text-align:center;
+
+    font-size:60px;
+
+    margin-bottom:15px;
+}
+
+.login-card p{
+
+    text-align:center;
+
+    margin-bottom:30px;
+
+    color:#ccc;
+}
+
+label{
+
+    display:block;
+
+    margin-top:20px;
+
+    margin-bottom:10px;
+
+    font-size:20px;
+}
+
+input{
+
+    width:100%;
+
+    padding:18px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:12px;
+
+    background:rgba(255,255,255,.15);
+
+    color:white;
+
+    font-size:18px;
+}
+
+input::placeholder{
+
+    color:#ddd;
+}
+
+button{
+
+    width:100%;
+
+    margin-top:30px;
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:15px;
+
+    font-size:22px;
+
+    background:linear-gradient(to right,#8a2be2,#4169e1);
+
+    color:white;
+
+    cursor:pointer;
+}
+
+button:hover{
+
+    transform:scale(1.03);
+}
+
+.bottom-text{
+
+    text-align:center;
+
+    margin-top:25px;
+}
+
+.bottom-text a{
+
+    color:#4da6ff;
+
+    margin-left:10px;
+
+    text-decoration:none;
+}

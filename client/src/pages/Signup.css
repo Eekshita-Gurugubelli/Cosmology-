@@ -1,0 +1,132 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.signup-container{
+
+    width:100vw;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+
+.signup-card{
+
+    width:450px;
+
+    background:rgba(0,0,0,0.25);
+
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,0.2);
+
+    padding:45px;
+
+    border-radius:25px;
+
+    color:white;
+
+    box-shadow:0 0 20px rgba(255,255,255,.3);
+}
+
+.signup-card h1{
+
+    text-align:center;
+
+    font-size:50px;
+
+    margin-bottom:15px;
+}
+
+.signup-card p{
+
+    text-align:center;
+
+    color:#ccc;
+
+    margin-bottom:25px;
+}
+
+label{
+
+    display:block;
+
+    margin-top:15px;
+
+    margin-bottom:8px;
+
+    font-size:18px;
+}
+
+input{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:12px;
+
+    background:rgba(255,255,255,.15);
+
+    color:white;
+
+    font-size:17px;
+}
+
+input::placeholder{
+    color:#ddd;
+}
+
+button{
+
+    width:100%;
+
+    margin-top:30px;
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:15px;
+
+    font-size:22px;
+
+    background:linear-gradient(to right,#8a2be2,#4169e1);
+
+    color:white;
+
+    cursor:pointer;
+}
+
+button:hover{
+
+    transform:scale(1.03);
+}
+
+.bottom-text{
+
+    text-align:center;
+
+    margin-top:20px;
+}
+
+.bottom-text a{
+
+    margin-left:10px;
+
+    color:#66b3ff;
+
+    text-decoration:none;
+}

@@ -1,0 +1,115 @@
+/* 1. Global Reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. Main Layout Container (Applies to both Dashboard and Detail pages) */
+.planetary-container{
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* 3. Main Dashboard Title */
+.title{
+    color: white;
+    font-size: 50px;
+    margin-bottom: 40px;
+    text-shadow: 0 0 20px cyan;
+    font-family: sans-serif;
+}
+
+/* 4. Dashboard Button Grid Layout */
+.button-grid{
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* Dashboard Buttons Base Style */
+.button-grid button{
+    padding: 25px;
+    font-size: 28px;
+    color: white;
+    border: none;
+    border-radius: 20px;
+
+    background: rgba(0, 0, 50, 0.5);
+    box-shadow: 0 0 15px cyan;
+
+    cursor: pointer;
+    transition: 0.3s;
+    font-family: sans-serif;
+    text-align: center;
+}
+
+/* Dashboard Buttons Hover Effect */
+.button-grid button:hover{
+    transform: scale(1.03);
+    background: rgba(0, 100, 255, 0.4);
+}
+
+/* ==========================================
+   5. New Detail Page Content Styling (White Text)
+   ========================================== */
+
+/* Structural layout adjustments for the open view page */
+.detail-page {
+    justify-content: flex-start; /* Aligns text gracefully from top down instead of dead center */
+    padding-top: 60px;
+    overflow-y: auto; /* Allows scrolling if text extends on smaller screens */
+}
+
+/* The wrapper surrounding the text info */
+.content-card {
+    max-width: 850px;
+    width: 100%;
+    padding: 20px;
+    font-family: sans-serif;
+}
+
+/* Main Heading inside Detail Page */
+.detail-title {
+    color: white;
+    font-size: 45px;
+    margin-bottom: 20px;
+    text-shadow: 0 0 15px cyan;
+}
+
+/* Intro Paragraph */
+.intro-text {
+    color: white;
+    font-size: 12px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+/* Block structures for sub-sections */
+.topic-section {
+    margin-bottom: 35px;
+}
+
+/* Sub-headings (e.g., The Nebular Hypothesis, Accretion Process) */
+.topic-section h3 {
+    color: white;
+    font-size: 16px;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+/* Paragraph content details under sub-headings */
+.topic-section p {
+    color: white;
+    font-size: 20px;
+    line-height: 1.6;
+}
